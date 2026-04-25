@@ -1,0 +1,9 @@
+{
+  "random": [
+    {"step": 1, "reward": 2.1, "resources": 18, "collapsed": false}
+  ],
+  "trained": [
+    {"step": 1, "reward": 3.4, "resources": 19, "collapsed": false}
+  ],
+  "note": "Regenerate with your evaluation script; placeholders for the pitch demo."
+}

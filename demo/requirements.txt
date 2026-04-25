@@ -1,0 +1,6 @@
+# On Python 3.9, pin a pair that work together; on 3.10+ you can use gradio>=5.
+gradio==4.44.0
+huggingface-hub==0.19.4
+transformers>=4.40
+torch
+accelerate>=0.27
