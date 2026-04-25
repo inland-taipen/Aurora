@@ -4,6 +4,10 @@ A **meta-agent** (AURORA) learns **ACCEPT** vs **REJECT** for proposed reality/r
 
 This repo matches the **OpenEnv-style layout** + **Colab single-file env** from the AURORA implementation guide.
 
+## Colab and Hugging Face (detailed)
+
+See **[`docs/COLAB_AND_HF.md`](docs/COLAB_AND_HF.md)** for GitHub push, Colab training, Hub model upload, and Gradio Space setup.
+
 ## All local phases (script)
 
 From the repo root (creates `.venv` if needed):
