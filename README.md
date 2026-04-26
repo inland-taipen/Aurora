@@ -4,9 +4,20 @@ A **meta-agent** (AURORA) learns **ACCEPT** vs **REJECT** for proposed reality/r
 
 This repo matches the **OpenEnv-style layout** + **Colab single-file env** from the AURORA implementation guide.
 
+## Links (for submissions)
+
+| | URL |
+|---|-----|
+| **Trained model (HF Hub)** | [lokiii005/Aurora](https://huggingface.co/lokiii005/Aurora) |
+| **Live demo (Gradio Space)** | **Deploy from [`space/`](space/)** — `app.py` + `requirements.txt`, variable `AURORA_MODEL=lokiii005/Aurora`. See [`space/README.md`](space/README.md). |
+| **Model card (paste into HF README)** | [`docs/hf_readme_paste.md`](docs/hf_readme_paste.md) — instructions: [`docs/MODEL_CARD_HF.md`](docs/MODEL_CARD_HF.md) |
+
 ## Colab and Hugging Face (detailed)
 
-See **[`docs/COLAB_AND_HF.md`](docs/COLAB_AND_HF.md)** for GitHub push, Colab training, Hub model upload, and Gradio Space setup.
+- **Colab cells in execution order (quickest copy-paste):** [`docs/COLAB_CELLS_IN_ORDER.md`](docs/COLAB_CELLS_IN_ORDER.md)  
+- **All Colab cells (longer guide):** [`docs/COLAB_COMPLETE_GUIDE.md`](docs/COLAB_COMPLETE_GUIDE.md)  
+- **Uploadable notebook:** [`colab/AURORA_TRAIN_COLAB.ipynb`](colab/AURORA_TRAIN_COLAB.ipynb) (in Colab: **File → Upload notebook**)  
+- **HF + Space + Git extra notes:** [`docs/COLAB_AND_HF.md`](docs/COLAB_AND_HF.md)
 
 ## All local phases (script)
 
